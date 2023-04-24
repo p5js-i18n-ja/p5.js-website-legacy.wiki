@@ -2,7 +2,7 @@
 ##	00_Structure	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	00_Statements_and_Comments.js	|	✅	|	🏁	|	afsdfasd	|
+|	00_Statements_and_Comments.js	|	✅	|	🏁	|	|
 |	01_Coordinates.js	|	✅	|	🏁	|		|
 |	02_Width_and_Height.js	|	🏃	|		|		|
 |	03_Setup_and_Draw.js	|		|		|		|
