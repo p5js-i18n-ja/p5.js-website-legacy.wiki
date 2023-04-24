@@ -17,20 +17,20 @@ https://github.com/processing/p5.js-website をフォークし、日本語用の
 プルリクエスト、よろしくお願いします！  
 会話や決定事項が必要な場合は下記の Discord にご参加くださいませ。
 
-## プロジェクトの概要
+## Overview
 
 プロジェクトのきっかけやコンセプトの理解はこちらをご覧ください。
 
 - [p5.js ドキュメント日本語翻訳プロジェクトへようこそ！](https://qiita.com/shibomb/items/153bf3460b70206bd727)
 
-## プロジェクトステータス
+## Status
 
 本プロジェクトは目下翻訳作業中です。
 詳細な進捗状況は下記ををご覧ください。
 
 - [[プロジェクト進捗状況|ProjectPogressReport]]
 
-# CONTRIBUTING
+# Contributing
 
 ## Organization に参加する
 
@@ -42,7 +42,7 @@ https://github.com/processing/p5.js-website をフォークし、日本語用の
 
 この Discord サーバーではプロジェクトに関する議論、Organization の運営などが行われています。サーバーへの参加後に Organization に招待してもらいましょう。
 
-## Fork・PR について
+## Fork・PR
 
 このプロジェクトでは [p5js-i18n-ja/p5.js-website](https://github.com/p5js-i18n-ja/p5.js-website) のリポジトリに翻訳の成果物が置かれています。
 翻訳の提案などがある場合はこのリポジトリを Fork して PR を出してください！
@@ -55,13 +55,13 @@ Fork・PR の方法については、以下の記事なども参考になりま�
 - [リポジトリをフォークする - GitHub Docs](https://docs.github.com/ja/get-started/quickstart/fork-a-repo)
 - [pull request の作成 - GitHub Docs](https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
 
-# 翻訳にあたってのスタイルガイド・ルール等
+# Style Guide, Rules
 
 - [[スタイルガイド|StyleGuide]]
 
 ---
 
-# 各種リンク
+# Links
 
 | Name            | Link                                                                                                                                      |
 | --------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
