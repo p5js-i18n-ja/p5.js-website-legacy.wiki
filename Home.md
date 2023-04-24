@@ -1,18 +1,18 @@
-# CONTRIBUTING
-
 p5jsウェブサイトの日本語訳プロジェクトに興味を持ってくださりありがとうございます！ここでは、このプロジェクトの概要や貢献する様々な方法を紹介します。
+
+# プロジェクト
 
 ## プロジェクトの概要
 
 プロジェクトのきっかけやコンセプトの理解はこちらをご覧ください。
-
-[p5.jsドキュメント日本語翻訳プロジェクトへようこそ！](https://qiita.com/shibomb/items/153bf3460b70206bd727) 
-
+- [p5.jsドキュメント日本語翻訳プロジェクトへようこそ！](https://qiita.com/shibomb/items/153bf3460b70206bd727) 
 
 ## プロジェクトステータス
 本プロジェクトは目下翻訳作業中です。
 詳細な進捗状況は下記ををご覧ください。 
 - [[プロジェクト進捗状況|ProjectPogressReport]] 
+
+# CONTRIBUTING
 
 ## Organizationに参加する
 
@@ -20,7 +20,7 @@ p5jsウェブサイトの日本語訳プロジェクトに興味を持ってく�
 
 このOrganizationに参加したい場合、まずはDiscordサーバーに参加してください！
 
-招待リンク: https://discord.gg/eAypr2BaMU
+- 招待リンク: https://discord.gg/eAypr2BaMU
 
 このDiscordサーバーではプロジェクトに関する議論、Organizationの運営などが行われています。サーバーへの参加後にOrganizationに招待してもらいましょう。
 
@@ -36,6 +36,6 @@ Fork・PRの方法については、以下の記事なども参考になりま�
 - [リポジトリをフォークする - GitHub Docs](https://docs.github.com/ja/get-started/quickstart/fork-a-repo)
 - [pull request の作成 - GitHub Docs](https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
 
-## 翻訳にあたってのスタイルガイド・ルール等
+# 翻訳にあたってのスタイルガイド・ルール等
 
 - [[スタイルガイド|StyleGuide]]
