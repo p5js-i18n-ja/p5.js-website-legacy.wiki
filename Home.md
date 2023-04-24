@@ -1,11 +1,11 @@
 ![p5.js i18n ja](https://github.com/p5js-i18n-ja/p5.js-website/wiki/assets/images/p5js-website-ja-jp-640x320.png)
 
-p5js ウェブサイトの日本語訳プロジェクトに興味を持ってくださりありがとうございます！  
+p5jsウェブサイトの日本語訳プロジェクトに興味を持ってくださりありがとうございます！  
 ここでは、このプロジェクトの概要や貢献する様々な方法を紹介します。
 
 # p5.js ウェブサイト 日本語翻訳 プロジェクト
 
-このプロジェクトは p5.js 公式ウェブサイト https://p5js.org の日本語翻訳を行なっています。  
+このプロジェクトは p5.js公式ウェブサイト https://p5js.org の日本語翻訳をおこなっています。  
 https://github.com/processing/p5.js-website をフォークし、日本語用のファイル群をメンテナンスしています。
 
 最新成果物はこちらです: https://p5js-i18n-ja.pages.dev/ja/
