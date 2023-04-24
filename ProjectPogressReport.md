@@ -1,5 +1,4 @@
 # メインページ
-トップページからの
 
 | エリア | URL | 翻訳状況 | レビュー状況 |
 | -- | -- | -- | -- |
@@ -18,14 +17,14 @@
 | コミュニティ | [/ja/community/](https://p5js-i18n-ja.pages.dev/ja/community/) | ✅ |  |
 | ショーケース | [showcase.p5js.org](https://showcase.p5js.org) <br/>外部サイトのため対象外 | - | - |
 
-## リファレンス
+# リファレンス
 
 (WIP)
 
-## 学ぶ
+# 学ぶ
 
 (WIP)
 
-## サンプル
+# サンプル
 
 (WIP)
