@@ -60,8 +60,8 @@
 |	06_Blur.js	|	✅	|	🏁	|		|
 |	07_EdgeDetection.js	|	✅	|	🏁	|		|
 |	08_Brightness.js	|	✅	|	🏁	|		|
-|	09_Convolution.js	|	✅	|		|		|
-|	10_Copy_Method.js	|	✅	|		|		|
+|	09_Convolution.js	|	✅	|	🏃	|		|
+|	10_Copy_Method.js	|	✅	|	🏃	|		|
 ##	07_Color	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
