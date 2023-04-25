@@ -32,28 +32,37 @@ https://github.com/processing/p5.js-website をフォークし、日本語用の
 
 # Contributing
 
-## Organization に参加する
+## チームに参加する
 
-翻訳プロジェクトは GitHub Organization [p5js-i18n-ja](https://github.com/p5js-i18n-ja)内で行われています。
+このプロジェクトは有志で集まっている GitHub Organization [p5js-i18n-ja](https://github.com/p5js-i18n-ja) チームで管理・運営・活動をしています。
 
-この Organization に参加したい場合、まずは Discord サーバーに参加してください！
+本プロジェクトにご興味をいただき参加・検討をされる場合は、まずは本プロジェクトのDiscordコミュニティに参加してください！
+
+![Discordコミュニティサーバー](https://github.com/p5js-i18n-ja/p5.js-website/wiki/assets/images/discord-community.png)
 
 - 招待リンク: https://discord.gg/eAypr2BaMU
 
-この Discord サーバーではプロジェクトに関する議論、Organization の運営などが行われています。サーバーへの参加後に Organization に招待してもらいましょう。
+このDiscordコミュニティではプロジェクトに関する議論、運営、環境構築フォローなどが行われています。
 
-## Fork・PR
+> Discordコミュニティって外から見えずらいので、ちょっと覗いてみるのを躊躇されるかもしれません・・・でも、ご興味ある方は気軽に入ってみてください。合わなければ、すぐに抜けていただいても全然構いません！
 
-このプロジェクトでは [p5js-i18n-ja/p5.js-website](https://github.com/p5js-i18n-ja/p5.js-website) のリポジトリに翻訳の成果物が置かれています。
-翻訳の提案などがある場合はこのリポジトリを Fork して PR を出してください！
+参加後、チームへの参加申請を行なっていただけます。
+
+## Fork・プルリクエストで貢献する
+
+このプロジェクトでは [p5js-i18n-ja/p5.js-website](https://github.com/p5js-i18n-ja/p5.js-website) リポジトリに成果物を管理しています。
+
+チーム内外に関わらず翻訳の提案などがある場合は、このリポジトリを Fork してプルリクエストを送ってください！
+
 具体的な作業手順については下記を参考にしてください。
 
 - [[Git HowTo|GitHowTo]]
 
-Fork・PR の方法については、以下の記事なども参考になります:
+Fork・プルリクエスト(PR)の方法については、以下の記事なども参考になります:
 
 - [リポジトリをフォークする - GitHub Docs](https://docs.github.com/ja/get-started/quickstart/fork-a-repo)
 - [pull request の作成 - GitHub Docs](https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
+
 
 # Style Guide, Rules
 
