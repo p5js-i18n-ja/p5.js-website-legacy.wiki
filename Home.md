@@ -83,8 +83,7 @@ Fork・プルリクエスト(PR)の方法については、以下の記事など
 
 # Contact
 
-取り急ぎのご質問などは [Discord コミュニティ](https://discord.gg/eAypr2BaMU) または 下記コントリビュータにご連絡ください。  
-[@shibomb Twitter](https://twitter.com/shibombxyz)
+取り急ぎのご質問などは [Discord コミュニティ](https://discord.gg/eAypr2BaMU) または [Twitter](https://twitter.com/p5js_i18n_ja) にご連絡ください。  
 
 
 ---
