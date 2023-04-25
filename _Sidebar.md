@@ -1,6 +1,6 @@
 ### ホーム
 * [[ホーム|Home]]
-* [概要(Qiita)](https://qiita.com/shibomb/items/153bf3460b70206bd727)
+* [概要](https://qiita.com/shibomb/items/153bf3460b70206bd727)
 
 ### 参加方法
 * [チームに参加](https://github.com/p5js-i18n-ja/p5.js-website/wiki#%E3%83%81%E3%83%BC%E3%83%A0%E3%81%AB%E5%8F%82%E5%8A%A0%E3%81%99%E3%82%8B)
@@ -13,7 +13,7 @@
 
 ### ガイダンス
 * [[スタイルガイド|StyleGuide]]
-* [[Git HowTo|GitHowTo]]
+* [[はじめてのGit|GitHowTo]]
 
 ### リンク
 * [Discordコミュニティ](https://discord.gg/eAypr2BaMU)
