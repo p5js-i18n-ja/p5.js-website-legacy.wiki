@@ -42,5 +42,7 @@ draw()など関数の丸カッコにはシングルバイトの丸カッコ()を
 サンプルページ内で「example」が登場した場合は「例」ではなく「サンプル」と訳します。
 
 正しい例:
-原文: This example is a port of Dan Shiffman's example for Processing.
-訳文: このサンプルは、ProcessingウェブサイトのDan ShiffmanによるConvolutionのサンプルを移植したものです。
+
+| 原文                                                             | 訳文                                                                                                |
+| ---------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| This example is a port of Dan Shiffman's example for Processing. | このサンプルは、ProcessingウェブサイトのDan ShiffmanによるConvolutionのサンプルを移植したものです。 |
