@@ -36,3 +36,11 @@
 ## 丸カッコの使い分け
 
 draw()など関数の丸カッコにはシングルバイトの丸カッコ()を使用し、それ以外にはマルチバイトの丸カッコ（）を使用します。
+
+## サンプルページでは「例」ではなく「サンプル」を使用する
+
+サンプルページ内で「example」が登場した場合は「例」ではなく「サンプル」と訳します。
+
+正しい例:
+原文: This example is a port of Dan Shiffman's example for Processing.
+訳文: このサンプルは、ProcessingウェブサイトのDan ShiffmanによるConvolutionのサンプルを移植したものです。
