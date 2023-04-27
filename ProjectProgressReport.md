@@ -23,9 +23,7 @@
 ## リファレンス
 - https://p5js-i18n-ja.pages.dev/ja/reference/
 
-| エリア | URL | 翻訳状況 | レビュー状況 | メモ |
-| -- | -- | :--: | :--: | -- |
-| リファレンス | https://p5js-i18n-ja.pages.dev/ja/reference/ | 862 / 862  |  |  |
+- [[リファレンスページの翻訳状況|ProjectProgressReport_reference]]
 
 
 ## 学ぶ
