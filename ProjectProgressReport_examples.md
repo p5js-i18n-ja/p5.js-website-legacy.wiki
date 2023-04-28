@@ -101,9 +101,9 @@
 ##	09_Simulate	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	00_Forces.js	|	✅	|		|		|
-|	01_ParticleSystem.js	|	✅	|		|		|
-|	02_Flocking.js	|	✅	|		|		|
+|	00_Forces.js	|	✅	|	🏃	|		|
+|	01_ParticleSystem.js	|	✅	|	🏃	|		|
+|	02_Flocking.js	|	✅	|	🏃	|		|
 |	03_WolframCA.js	|	✅	|		|		|
 |	04_GameOfLife.js	|	✅	|		|		|
 |	05_MultipleParticleSystems.js	|	✅	|		|		|
