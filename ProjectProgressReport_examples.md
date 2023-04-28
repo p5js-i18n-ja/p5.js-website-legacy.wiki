@@ -111,19 +111,19 @@
 |	07_LSystems.js	|	✅	|		|		|
 |	08_Spring.js	|	✅	|		|		|
 |	09_Springs.js	|	✅	|		|		|
-|	10_SoftBody.js	|	✅	|	🏃	|		|
-|	11_SmokeParticleSystem.js	|	✅	|	🏃	|		|
-|	12_BrownianMotion.js	|	✅	|	🏃	|		|
-|	13_Chain.js	|	✅	|	🏃	|		|
-|	14_SnowflakeParticleSystem.js	|	✅	|	🏃	|		|
-|	15_penrose_tiles.js	|	✅	|	🏃	|		|
-|	16_Recursive_Tree.js	|	✅	|	🏃	|		|
-|	17_Mandelbrot.js	|	✅	|	🏃	|		|
-|	18_Koch.js	|	✅	|	🏃	|		|
-|	19_Bubblesort.js	|	✅	|	🏃	|		|
-|	20_SteepingFeet.js	|	✅	|	🏃	|		|
-|	21_Particle.js	|	✅	|	🏃	|		|
-|	22_Quicksort.js	|	✅	|	🏃	|		|
+|	10_SoftBody.js	|	✅	|	🏁	|		|
+|	11_SmokeParticleSystem.js	|	✅	|	🏁	|		|
+|	12_BrownianMotion.js	|	✅	|	🏁	|		|
+|	13_Chain.js	|	✅	|	🏁	|		|
+|	14_SnowflakeParticleSystem.js	|	✅	|	🏁	|		|
+|	15_penrose_tiles.js	|	✅	|	🏁	|		|
+|	16_Recursive_Tree.js	|	✅	|	🏁	|		|
+|	17_Mandelbrot.js	|	✅	|	🏁	|		|
+|	18_Koch.js	|	✅	|	🏁	|		|
+|	19_Bubblesort.js	|	✅	|	🏁	|		|
+|	20_SteepingFeet.js	|	✅	|	🏁	|		|
+|	21_Particle.js	|	✅	|	🏁	|		|
+|	22_Quicksort.js	|	✅	|	🏁	|		|
 ##	10_Interaction	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
