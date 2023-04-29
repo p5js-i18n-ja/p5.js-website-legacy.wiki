@@ -32,9 +32,9 @@ https://github.com/processing/p5.js-website をフォークし、日本語用の
 
 # Contributing
 
-## チームに参加する
+## コミュニティに参加する
 
-このプロジェクトは有志で集まっている GitHub Organization [p5js-i18n-ja](https://github.com/p5js-i18n-ja) チームで管理・運営・活動をしています。
+このプロジェクトは有志で集まっているコミュニティで管理・運営・活動をしています。
 
 本プロジェクトにご興味をいただき参加・検討をされる場合は、まずは本プロジェクトのDiscordコミュニティに参加してください！
 
@@ -45,8 +45,6 @@ https://github.com/processing/p5.js-website をフォークし、日本語用の
 このDiscordコミュニティではプロジェクトに関する議論、運営、環境構築フォローなどが行われています。
 
 > Discordコミュニティって外から見えずらいので、ちょっと覗いてみるのを躊躇されるかもしれません・・・でも、ご興味ある方は気軽に入ってみてください。合わなければ、すぐに抜けていただいても全然構いません！
-
-参加後、チームへの参加申請を行なっていただけます。
 
 ## Fork・プルリクエストで貢献する
 
@@ -63,6 +61,15 @@ Fork・プルリクエスト(PR)の方法については、以下の記事など
 - [リポジトリをフォークする - GitHub Docs](https://docs.github.com/ja/get-started/quickstart/fork-a-repo)
 - [pull request の作成 - GitHub Docs](https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
 
+## 運営チームに参加する
+
+運営側メンバーとしてご参画いただける場合は、有志で集まっている GitHub Organization [p5js-i18n-ja](https://github.com/p5js-i18n-ja) チームに招待いたします。
+
+特性上、運営の根幹に関わる立場となりますので、参加にはいくつかのプロセスを経ての参加となりますこと、ご了承ください。
+
+詳細は、Discordコミュニティにて掲載しております。
+
+[Discordコミュニティサーバー::運営GitHubチーム参加](https://discord.com/channels/1086928473492312164/1100419874083307640/1101302140380663859)
 
 # Style Guide, Rules
 
