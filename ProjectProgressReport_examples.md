@@ -104,9 +104,9 @@
 |	00_Forces.js	|	✅	|	🏃	|		|
 |	01_ParticleSystem.js	|	✅	|	🏃	|		|
 |	02_Flocking.js	|	✅	|	🏃	|		|
-|	03_WolframCA.js	|	✅	|		|		|
-|	04_GameOfLife.js	|	✅	|		|		|
-|	05_MultipleParticleSystems.js	|	✅	|		|		|
+|	03_WolframCA.js	|	✅	|	🏃	|		|
+|	04_GameOfLife.js	|	✅	|	🏃	|		|
+|	05_MultipleParticleSystems.js	|	✅	|	🏃	|		|
 |	06_Spirograph.js	|	✅	|		|		|
 |	07_LSystems.js	|	✅	|		|		|
 |	08_Spring.js	|	✅	|		|		|
