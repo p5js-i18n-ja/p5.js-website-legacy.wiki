@@ -101,16 +101,16 @@
 ##	09_Simulate	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	00_Forces.js	|	✅	|	🏃	|		|
-|	01_ParticleSystem.js	|	✅	|	🏃	|		|
-|	02_Flocking.js	|	✅	|	🏃	|		|
-|	03_WolframCA.js	|	✅	|	🏃	|		|
-|	04_GameOfLife.js	|	✅	|	🏃	|		|
-|	05_MultipleParticleSystems.js	|	✅	|	🏃	|		|
-|	06_Spirograph.js	|	✅	|	🏃	|		|
-|	07_LSystems.js	|	✅	|	🏃	|		|
-|	08_Spring.js	|	✅	|	🏃	|		|
-|	09_Springs.js	|	✅	|	🏃	|		|
+|	00_Forces.js	|	✅	|	🏁	|		|
+|	01_ParticleSystem.js	|	✅	|	🏁	|		|
+|	02_Flocking.js	|	✅	|	🏁	|		|
+|	03_WolframCA.js	|	✅	|	🏁	|		|
+|	04_GameOfLife.js	|	✅	|	🏁	|		|
+|	05_MultipleParticleSystems.js	|	✅	|	🏁	|		|
+|	06_Spirograph.js	|	✅	|	🏁	|		|
+|	07_LSystems.js	|	✅	|	🏁	|		|
+|	08_Spring.js	|	✅	|	🏁	|		|
+|	09_Springs.js	|	✅	|	🏁	|		|
 |	10_SoftBody.js	|	✅	|	🏁	|		|
 |	11_SmokeParticleSystem.js	|	✅	|	🏁	|		|
 |	12_BrownianMotion.js	|	✅	|	🏁	|		|
