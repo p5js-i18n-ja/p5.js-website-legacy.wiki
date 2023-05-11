@@ -6,7 +6,7 @@
 |	describe()	|	✅	|	🏃	|		|
 |	describeElement()	|	✅	|	🏃	|		|
 |	textOutput()	|	✅	|	🏃	|		|
-|	gridOutput()	|	✅	|		|		|
+|	gridOutput()	|	✅	|	🏃	|		|
 |	print()	|	✅	|		|		|
 |	frameCount	|	✅	|		|		|
 |	deltaTime	|	✅	|		|		|
