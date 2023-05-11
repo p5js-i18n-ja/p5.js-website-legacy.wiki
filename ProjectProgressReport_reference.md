@@ -3,9 +3,9 @@
 ##	環境	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	describe()	|	✅	|		|		|
-|	describeElement()	|	✅	|		|		|
-|	textOutput()	|	✅	|		|		|
+|	describe()	|	✅	|	🏁	|		|
+|	describeElement()	|	✅	|	🏁	|		|
+|	textOutput()	|	✅	|	🏁	|		|
 |	gridOutput()	|	✅	|		|		|
 |	print()	|	✅	|		|		|
 |	frameCount	|	✅	|		|		|
