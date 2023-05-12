@@ -30,7 +30,7 @@
 |	00_Variables.js	|		|		|		|
 |	01_True_and_False.js	|		|		|		|
 |	03_Variable_Scope.js	|		|		|		|
-|	04_Numbers.js	|		|		|		|
+|	04_Numbers.js	|	✅	|		|		|
 ##	03_Arrays	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
@@ -203,17 +203,17 @@
 ##	20_3D	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	00_geometries.js	|		|		|		|
-|	01_sine_cosine_in_3D.js	|		|		|		|
-|	02_multiple_lights.js	|		|		|		|
-|	03_materials.js	|		|		|		|
-|	04_textures.js	|		|		|		|
-|	05_ray_casting.js	|		|		|		|
-|	07_orbit_control.js	|		|		|		|
-|	08_basic_shader.js	|		|		|		|
-|	09_shader_as_a_texture.js	|		|		|		|
-|	10_passing_shader_uniforms.js	|		|		|		|
-|	11_shader_using_webcam.js	|		|		|		|
+|	00_geometries.js	|	🏃	|		|		|
+|	01_sine_cosine_in_3D.js	|	🏃	|		|		|
+|	02_multiple_lights.js	|	🏃	|		|		|
+|	03_materials.js	|	🏃	|		|		|
+|	04_textures.js	|	🏃	|		|		|
+|	05_ray_casting.js	|	🏃	|		|		|
+|	07_orbit_control.js	|	🏃	|		|		|
+|	08_basic_shader.js	|	🏃	|		|		|
+|	09_shader_as_a_texture.js	|	🏃	|		|		|
+|	10_passing_shader_uniforms.js	|	🏃	|		|		|
+|	11_shader_using_webcam.js	|	🏃	|		|		|
 ##	21_Input	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
