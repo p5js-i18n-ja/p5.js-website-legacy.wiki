@@ -3,10 +3,10 @@
 ##	環境	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	describe()	|	✅	|	🏃	|		|
-|	describeElement()	|	✅	|	🏃	|		|
-|	textOutput()	|	✅	|	🏃	|		|
-|	gridOutput()	|	✅	|	🏃	|		|
+|	describe()	|	✅	|	🏁	|		|
+|	describeElement()	|	✅	|	🏁	|		|
+|	textOutput()	|	✅	|	🏁	|		|
+|	gridOutput()	|	✅	|	🏁	|		|
 |	print()	|	✅	|		|		|
 |	frameCount	|	✅	|		|		|
 |	deltaTime	|	✅	|		|		|
@@ -32,11 +32,11 @@
 ###	作成と読み取り	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	alpha()	|	✅	|		|		|
-|	blue()	|	✅	|		|		|
-|	brightness()	|	✅	|		|		|
-|	color()	|	✅	|		|		|
-|	green()	|	✅	|		|		|
+|	alpha()	|	✅	|	🏃	|		|
+|	blue()	|	✅	|	🏃	|		|
+|	brightness()	|	✅	|	🏃	|		|
+|	color()	|	✅	|	🏃	|		|
+|	green()	|	✅	|	🏃	|		|
 |	hue()	|	✅	|		|		|
 |	lerpColor()	|	✅	|		|		|
 |	lightness()	|	✅	|		|		|
