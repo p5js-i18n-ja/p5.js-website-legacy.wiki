@@ -37,7 +37,7 @@
 |	brightness()	|	✅	|	🏃	|		|
 |	color()	|	✅	|	🏃	|		|
 |	green()	|	✅	|	🏃	|		|
-|	hue()	|	✅	|		|		|
+|	hue()	|	✅	|	🏃	|		|
 |	lerpColor()	|	✅	|		|		|
 |	lightness()	|	✅	|		|		|
 |	red()	|	✅	|		|		|
