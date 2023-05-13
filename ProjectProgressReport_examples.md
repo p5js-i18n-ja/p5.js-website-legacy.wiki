@@ -30,7 +30,7 @@
 |	00_Variables.js	|		|		|		|
 |	01_True_and_False.js	|		|		|		|
 |	03_Variable_Scope.js	|		|		|		|
-|	04_Numbers.js	|	✅	|	🏃	|		|
+|	04_Numbers.js	|	✅	|	🏁	|		|
 ##	03_Arrays	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
