@@ -32,15 +32,15 @@
 ###	作成と読み取り	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	alpha()	|	✅	|	🏃	|		|
-|	blue()	|	✅	|	🏃	|		|
-|	brightness()	|	✅	|	🏃	|		|
-|	color()	|	✅	|	🏃	|		|
-|	green()	|	✅	|	🏃	|		|
-|	hue()	|	✅	|	🏃	|		|
-|	lerpColor()	|	✅	|		|		|
-|	lightness()	|	✅	|		|		|
-|	red()	|	✅	|		|		|
+|	alpha()	|	✅	|	🏁	|		|
+|	blue()	|	✅	|	🏁	|		|
+|	brightness()	|	✅	|	🏁	|		|
+|	color()	|	✅	|	🏁	|		|
+|	green()	|	✅	|	🏁	|		|
+|	hue()	|	✅	|	🏁	|		|
+|	lerpColor()	|	✅	|	🏃	|		|
+|	lightness()	|	✅	|	🏃	|		|
+|	red()	|	✅	|	🏃	|		|
 |	saturation()	|	✅	|		|		|
 |	p5.Color	|	✅	|		|		|
 ###	設定	
