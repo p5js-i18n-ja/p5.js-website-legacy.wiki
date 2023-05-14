@@ -38,9 +38,9 @@
 |	color()	|	✅	|	🏁	|		|
 |	green()	|	✅	|	🏁	|		|
 |	hue()	|	✅	|	🏁	|		|
-|	lerpColor()	|	✅	|	🏃	|		|
-|	lightness()	|	✅	|	🏃	|		|
-|	red()	|	✅	|	🏃	|		|
+|	lerpColor()	|	✅	|	🏁	|		|
+|	lightness()	|	✅	|	🏁	|		|
+|	red()	|	✅	|	🏁	|		|
 |	saturation()	|	✅	|		|		|
 |	p5.Color	|	✅	|		|		|
 ###	設定	
