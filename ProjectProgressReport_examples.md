@@ -5,11 +5,11 @@
 |	00_Statements_and_Comments.js	|	✅	|	🏁	|	|
 |	01_Coordinates.js	|	✅	|	🏁	|		|
 |	02_Width_and_Height.js	|	🏃	|		|		|
-|	03_Setup_and_Draw.js	|	✅	|		|		|
-|	04_No_Loop.js	|	✅	|		|		|
-|	05_Loop.js	|	✅	|		|		|
-|	06_Redraw.js	|	✅	|		|		|
-|	07_Functions.js	|	✅	|		|		|
+|	03_Setup_and_Draw.js	|	✅	|	🏃	|		|
+|	04_No_Loop.js	|	✅	|	🏁	|		|
+|	05_Loop.js	|	✅	|	🏃	|		|
+|	06_Redraw.js	|	✅	|	🏁	|		|
+|	07_Functions.js	|	✅	|	🏁	|		|
 |	08_Recursion.js	|	🏃	|		|		|
 |	09_Create_Graphics.js	|		|		|		|
 ##	01_Form	
