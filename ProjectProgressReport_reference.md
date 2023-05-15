@@ -41,14 +41,14 @@
 |	lerpColor()	|	✅	|	🏁	|		|
 |	lightness()	|	✅	|	🏁	|		|
 |	red()	|	✅	|	🏁	|		|
-|	saturation()	|	✅	|	🏃	|		|
+|	saturation()	|	✅	|	🏁	|		|
 |	p5.Color	|	✅	|		|		|
 ###	設定	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	background()	|	✅	|	🏃	|		|
-|	clear()	|	✅	|		|		|
-|	colorMode()	|	✅	|		|		|
+|	background()	|	✅	|	🏁	|		|
+|	clear()	|	✅	|	🏃	|		|
+|	colorMode()	|	✅	|	🏃	|		|
 |	fill()	|	✅	|		|		|
 |	noFill()	|	✅	|		|		|
 |	noStroke()	|	✅	|		|		|
