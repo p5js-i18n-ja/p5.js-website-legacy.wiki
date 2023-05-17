@@ -49,7 +49,7 @@
 |	background()	|	✅	|	🏁	|		|
 |	clear()	|	✅	|	🏁	|		|
 |	colorMode()	|	✅	|	🏁	|		|
-|	fill()	|	✅	|		|		|
+|	fill()	|	✅	|	🏃	|		|
 |	noFill()	|	✅	|		|		|
 |	noStroke()	|	✅	|		|		|
 |	stroke()	|	✅	|		|		|
