@@ -47,8 +47,8 @@
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
 |	background()	|	✅	|	🏁	|		|
-|	clear()	|	✅	|	🏃	|		|
-|	colorMode()	|	✅	|	🏃	|		|
+|	clear()	|	✅	|	🏁	|		|
+|	colorMode()	|	✅	|	🏁	|		|
 |	fill()	|	✅	|		|		|
 |	noFill()	|	✅	|		|		|
 |	noStroke()	|	✅	|		|		|
