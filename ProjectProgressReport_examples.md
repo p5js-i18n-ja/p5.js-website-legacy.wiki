@@ -11,7 +11,7 @@
 |	06_Redraw.js	|	✅	|	🏁	|		|
 |	07_Functions.js	|	✅	|	🏁	|		|
 |	08_Recursion.js	|	✅	|	🏁	|		|
-|	09_Create_Graphics.js	|		|		|		|
+|	09_Create_Graphics.js	|	✅	|	🏃	|		|
 ##	01_Form	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
@@ -34,9 +34,9 @@
 ##	03_Arrays	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	00_Array.js	|		|		|		|
-|	01_Array_2d.js	|		|		|		|
-|	02_Array_Objects.js	|		|		|		|
+|	00_Array.js	|	✅	|	🏃	|		|
+|	01_Array_2d.js	|	✅	|	🏃	|		|
+|	02_Array_Objects.js	|	✅	|	🏃	|		|
 |	03_Walk_Over_2dArray.js	|		|		|		|
 ##	04_Control	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
