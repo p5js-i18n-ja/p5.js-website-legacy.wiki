@@ -49,10 +49,10 @@
 |	background()	|	✅	|	🏁	|		|
 |	clear()	|	✅	|	🏁	|		|
 |	colorMode()	|	✅	|	🏁	|		|
-|	fill()	|	✅	|	🏃	|		|
-|	noFill()	|	✅	|		|		|
-|	noStroke()	|	✅	|		|		|
-|	stroke()	|	✅	|		|		|
+|	fill()	|	✅	|	🏁	|		|
+|	noFill()	|	✅	|	🏃	|		|
+|	noStroke()	|	✅	|	🏃	|		|
+|	stroke()	|	✅	|	🏃	|		|
 |	erase()	|	✅	|		|		|
 |	noErase()	|	✅	|		|		|
 ##	形状							
