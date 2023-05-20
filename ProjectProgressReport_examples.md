@@ -157,13 +157,13 @@
 ##	13_Motion	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |
-|	01_non_orthogonal_reflection.js	|		|		|		|
-|	02_Linear_Motion.js	|		|		|		|
-|	03_Bounce.js	|		|		|		|
-|	04_Bouncy_Bubbles.js	|		|		|		|
-|	05_Morph.js	|		|		|		|
-|	06_Moving_On_Curves.js	|		|		|		|
-|	07_Circle_Collision.js	|		|		|		|
+|	01_non_orthogonal_reflection.js	|	🏃	|		|		|
+|	02_Linear_Motion.js	|	🏃	|		|		|
+|	03_Bounce.js	|	🏃	|		|		|
+|	04_Bouncy_Bubbles.js	|	🏃	|		|		|
+|	05_Morph.js	|	🏃	|		|		|
+|	06_Moving_On_Curves.js	|	🏃	|		|		|
+|	07_Circle_Collision.js	|	🏃	|		|		|
 ##	15_Instance_Mode	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |
