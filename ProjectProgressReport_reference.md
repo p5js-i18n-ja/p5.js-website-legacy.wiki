@@ -50,16 +50,16 @@
 |	clear()	|	✅	|	🏁	|		|
 |	colorMode()	|	✅	|	🏁	|		|
 |	fill()	|	✅	|	🏁	|		|
-|	noFill()	|	✅	|	🏃	|		|
-|	noStroke()	|	✅	|	🏃	|		|
-|	stroke()	|	✅	|	🏃	|		|
-|	erase()	|	✅	|		|		|
-|	noErase()	|	✅	|		|		|
+|	noFill()	|	✅	|	🏁	|		|
+|	noStroke()	|	✅	|	🏁	|		|
+|	stroke()	|	✅	|	🏁	|		|
+|	erase()	|	✅	|	🏃	|		|
+|	noErase()	|	✅	|	🏃	|		|
 ##	形状							
 ###	2D プリミティブ	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	arc()	|	✅	|		|		|
+|	arc()	|	✅	|	🏃	|		|
 |	ellipse()	|	✅	|		|		|
 |	circle()	|	✅	|		|		|
 |	line()	|	✅	|		|		|
