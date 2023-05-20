@@ -1,8 +1,8 @@
 # examples
-##	00_Structure	
+##	00_Structure
 | エリア | 翻訳状況 | レビュー状況 | メモ |
-| -- | :--: | :--: | -- |						
-|	00_Statements_and_Comments.js	|	✅	|	🏁	|	|
+| -- | :--: | :--: | -- |
+|	00_Statements_and_Comments.js	|	✅	|	🏁	|		|
 |	01_Coordinates.js	|	✅	|	🏁	|		|
 |	02_Width_and_Height.js	|	✅	|	🏁	|		|
 |	03_Setup_and_Draw.js	|	✅	|	🏁	|		|
@@ -11,10 +11,10 @@
 |	06_Redraw.js	|	✅	|	🏁	|		|
 |	07_Functions.js	|	✅	|	🏁	|		|
 |	08_Recursion.js	|	✅	|	🏁	|		|
-|	09_Create_Graphics.js	|	✅	|	🏃	|		|
+|	09_Create_Graphics.js	|	🏃	|		|		|
 ##	01_Form	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
-| -- | :--: | :--: | -- |						
+| -- | :--: | :--: | -- |
 |	00_Points_and_Lines.js	|	✅	|		|		|
 |	01_Shape_Primitives.js	|	🏃	|		|		|
 |	02_Pie_Chart.js	|	🏃	|		|		|
@@ -26,21 +26,21 @@
 |	08_Trig_Wheels_and_Pie_Chart.js	|		|		|		|
 ##	02_Data	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
-| -- | :--: | :--: | -- |						
+| -- | :--: | :--: | -- |
 |	00_Variables.js	|		|		|		|
 |	01_True_and_False.js	|		|		|		|
 |	03_Variable_Scope.js	|		|		|		|
 |	04_Numbers.js	|	✅	|	🏁	|		|
 ##	03_Arrays	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
-| -- | :--: | :--: | -- |						
-|	00_Array.js	|	✅	|	🏃	|		|
-|	01_Array_2d.js	|	✅	|	🏃	|		|
-|	02_Array_Objects.js	|	✅	|	🏃	|		|
-|	03_Walk_Over_2dArray.js	|		|		|		|
+| -- | :--: | :--: | -- |
+|	00_Array.js	|	🏃	|		|		|
+|	01_Array_2d.js	|	🏃	|		|		|
+|	02_Array_Objects.js	|	🏃	|		|		|
+|	03_Walk_Over_2dArray.js	|	🏃	|		|		|
 ##	04_Control	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
-| -- | :--: | :--: | -- |						
+| -- | :--: | :--: | -- |
 |	00_Iteration.js	|		|		|		|
 |	01_Embedded_Iteration.js	|		|		|		|
 |	02_Conditionals_1.js	|		|		|		|
@@ -50,7 +50,7 @@
 |	06_Conditional_Shapes.js	|		|		|		|
 ##	05_Image	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
-| -- | :--: | :--: | -- |						
+| -- | :--: | :--: | -- |
 |	00_Load_and_Display_Image.js	|	✅	|	🏁	|		|
 |	01_Background_Image.js	|	✅	|	🏁	|		|
 |	02_Transparency.js	|	✅	|	🏁	|		|
@@ -64,7 +64,7 @@
 |	10_Copy_Method.js	|	✅	|	🏁	|		|
 ##	07_Color	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
-| -- | :--: | :--: | -- |						
+| -- | :--: | :--: | -- |
 |	00_Hue.js	|		|		|		|
 |	01_Saturation.js	|		|		|		|
 |	02_Brightness.js	|		|		|		|
@@ -75,7 +75,7 @@
 |	07_Lerp_Color.js	|		|		|		|
 ##	08_Math	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
-| -- | :--: | :--: | -- |						
+| -- | :--: | :--: | -- |
 |	00_incrementdecrement.js	|		|		|		|
 |	01_operatorprecedence.js	|		|		|		|
 |	02_distance1d.js	|		|		|		|
@@ -100,7 +100,7 @@
 |	21_parametricEquation.js	|		|		|		|
 ##	09_Simulate	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
-| -- | :--: | :--: | -- |						
+| -- | :--: | :--: | -- |
 |	00_Forces.js	|	✅	|	🏁	|		|
 |	01_ParticleSystem.js	|	✅	|	🏁	|		|
 |	02_Flocking.js	|	✅	|	🏁	|		|
@@ -126,7 +126,7 @@
 |	22_Quicksort.js	|	✅	|	🏁	|		|
 ##	10_Interaction	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
-| -- | :--: | :--: | -- |						
+| -- | :--: | :--: | -- |
 |	10_Tickle.js	|		|		|		|
 |	11_WeightLine.js	|		|		|		|
 |	20_Follow1.js	|		|		|		|
@@ -141,7 +141,7 @@
 |	29_kaleidoscope.js	|		|		|		|
 ##	11_Objects	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
-| -- | :--: | :--: | -- |						
+| -- | :--: | :--: | -- |
 |	01_Objects.js	|		|		|		|
 |	02_Multiple_Objects.js	|		|		|		|
 |	03_Objects_Array.js	|		|		|		|
@@ -151,12 +151,12 @@
 |	06_Car_Instances.js	|		|		|		|
 ##	12_Lights	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
-| -- | :--: | :--: | -- |						
+| -- | :--: | :--: | -- |
 |	02_Directional.js	|		|		|		|
 |	05_Mixture.js	|		|		|		|
 ##	13_Motion	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
-| -- | :--: | :--: | -- |						
+| -- | :--: | :--: | -- |
 |	01_non_orthogonal_reflection.js	|		|		|		|
 |	02_Linear_Motion.js	|		|		|		|
 |	03_Bounce.js	|		|		|		|
@@ -166,12 +166,12 @@
 |	07_Circle_Collision.js	|		|		|		|
 ##	15_Instance_Mode	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
-| -- | :--: | :--: | -- |						
+| -- | :--: | :--: | -- |
 |	01_Instantiating.js	|		|		|		|
 |	02_Instance_Container.js	|		|		|		|
 ##	16_Dom	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
-| -- | :--: | :--: | -- |						
+| -- | :--: | :--: | -- |
 |	03_Input_Button.js	|		|		|		|
 |	04_Slider.js	|		|		|		|
 |	07_Modify_DOM.js	|		|		|		|
@@ -183,26 +183,26 @@
 |	13_DOM_Form_Elements.js	|		|		|		|
 ##	17_Drawing	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
-| -- | :--: | :--: | -- |						
+| -- | :--: | :--: | -- |
 |	00_Continuous_Lines.js	|		|		|		|
 |	01_Pattern.js	|		|		|		|
 |	02_Pulses.js	|		|		|		|
 ##	18_Transform	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
-| -- | :--: | :--: | -- |						
+| -- | :--: | :--: | -- |
 |	00_Translate.js	|		|		|		|
 |	01_Scale.js	|		|		|		|
 |	02_Rotate.js	|		|		|		|
 |	03_Arm.js	|		|		|		|
 ##	19_Typography	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
-| -- | :--: | :--: | -- |						
+| -- | :--: | :--: | -- |
 |	00_Letters.js	|		|		|		|
 |	01_Words.js	|		|		|		|
 |	02_Text_Rotation.js	|		|		|		|
 ##	20_3D	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
-| -- | :--: | :--: | -- |						
+| -- | :--: | :--: | -- |
 |	00_geometries.js	|	✅	|	🏁	|		|
 |	01_sine_cosine_in_3D.js	|	✅	|	🏁	|		|
 |	02_multiple_lights.js	|	✅	|	🏁	|		|
@@ -216,7 +216,7 @@
 |	11_shader_using_webcam.js	|	✅	|	🏁	|		|
 ##	21_Input	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
-| -- | :--: | :--: | -- |						
+| -- | :--: | :--: | -- |
 |	00_Clock.js	|		|		|		|
 |	01_Constrain.js	|		|		|		|
 |	02_Easing.js	|		|		|		|
@@ -231,12 +231,12 @@
 |	11_Storing_Input.js	|		|		|		|
 ##	22_Advanced_Data	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
-| -- | :--: | :--: | -- |						
+| -- | :--: | :--: | -- |
 |	00_Load_Saved_JSON.js	|		|		|		|
 |	01_Load_Saved_Table.js	|		|		|		|
 ##	33_Sound	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
-| -- | :--: | :--: | -- |						
+| -- | :--: | :--: | -- |
 |	00_Load_and_Play_Sound.js	|		|		|		|
 |	01_Preload_Sound.js	|		|		|		|
 |	02_soundFormats.js	|		|		|		|
@@ -261,7 +261,7 @@
 |	22_AmplitudeModulation.js	|		|		|		|
 ##	35_Mobile	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
-| -- | :--: | :--: | -- |						
+| -- | :--: | :--: | -- |
 |	00_Acceleration_Ball_Bounce.js	|		|		|		|
 |	01_Simple_Draw.js	|		|		|		|
 |	02_Acceleration_Color.js	|		|		|		|
@@ -269,7 +269,7 @@
 |	04_Tilted_3D_Box.js	|		|		|		|
 ##	90_Hello_P5	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
-| -- | :--: | :--: | -- |						
+| -- | :--: | :--: | -- |
 |	01_shapes.js	|		|		|		|
 |	02_interactivity.js	|		|		|		|
 |	03_interactivity.js	|		|		|		|
@@ -278,68 +278,3 @@
 |	05_weather.js	|		|		|		|
 |	06_drawing.js	|		|		|		|
 |	07_song.js	|		|		|		|
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
-								
