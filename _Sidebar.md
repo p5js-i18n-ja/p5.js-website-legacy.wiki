@@ -14,6 +14,7 @@
 
 ### ガイダンス
 * [[スタイルガイド|StyleGuide]]
+* [[└参考:VSCode置換|StyleGuide_replace_on_vscode]]
 * [[はじめてのGit|GitHowTo]]
 
 ### リンク
