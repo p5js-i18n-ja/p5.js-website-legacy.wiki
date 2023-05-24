@@ -107,3 +107,8 @@ draw()など関数の丸カッコにはシングルバイトの丸カッコ()を
 ```HTML
 このサンプルをローカルで実行するには2つの画像ファイルと実行中の <em><span class="strong">ローカルサーバー</span></em> が必要です。
 ```
+
+---
+
+### 参考: VSCodeの一括置換機能を使った変換のメモ
+[StyleGuide_replace_on_vscode](StyleGuide_replace_on_vscode)
