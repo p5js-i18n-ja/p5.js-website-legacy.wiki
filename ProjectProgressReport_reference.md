@@ -1,5 +1,6 @@
 								
 								
+								
 ##	環境	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
@@ -53,38 +54,38 @@
 |	noFill()	|	✅	|	🏁	|		|
 |	noStroke()	|	✅	|	🏁	|		|
 |	stroke()	|	✅	|	🏁	|		|
-|	erase()	|	✅	|	🏃	|		|
-|	noErase()	|	✅	|	🏃	|		|
+|	erase()	|	✅	|	🏁	|		|
+|	noErase()	|	✅	|	🏁	|		|
 ##	形状							
 ###	2D プリミティブ	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	arc()	|	✅	|	🏃	|		|
-|	ellipse()	|	✅	|		|		|
-|	circle()	|	✅	|		|		|
-|	line()	|	✅	|		|		|
-|	point()	|	✅	|		|		|
-|	quad()	|	✅	|		|		|
-|	rect()	|	✅	|		|		|
-|	square()	|	✅	|		|		|
-|	triangle()	|	✅	|		|		|
+|	arc()	|	✅	|	🏁	|		|
+|	ellipse()	|	✅	|	🏁	|		|
+|	circle()	|	✅	|	🏁	|		|
+|	line()	|	✅	|	🏁	|		|
+|	point()	|	✅	|	🏁	|		|
+|	quad()	|	✅	|	🏁	|		|
+|	rect()	|	✅	|	🏁	|		|
+|	square()	|	✅	|	🏁	|		|
+|	triangle()	|	✅	|	🏁	|		|
 ###	属性	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	ellipseMode()	|	✅	|		|		|
-|	noSmooth()	|	✅	|		|		|
-|	rectMode()	|	✅	|		|		|
-|	smooth()	|	✅	|		|		|
-|	strokeCap()	|	✅	|		|		|
-|	strokeJoin()	|	✅	|		|		|
-|	strokeWeight()	|	✅	|		|		|
+|	ellipseMode()	|	✅	|	🏁	|		|
+|	noSmooth()	|	✅	|	🏁	|		|
+|	rectMode()	|	✅	|	🏁	|		|
+|	smooth()	|	✅	|	🏁	|		|
+|	strokeCap()	|	✅	|	🏁	|		|
+|	strokeJoin()	|	✅	|	🏁	|		|
+|	strokeWeight()	|	✅	|	🏁	|		|
 ###	曲線	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	bezier()	|	✅	|		|		|
-|	bezierDetail()	|	✅	|		|		|
-|	bezierPoint()	|	✅	|		|		|
-|	bezierTangent()	|	✅	|		|		|
+|	bezier()	|	✅	|	🏁	|		|
+|	bezierDetail()	|	✅	|	🏃	|		|
+|	bezierPoint()	|	✅	|	🏃	|		|
+|	bezierTangent()	|	✅	|	🏃	|		|
 |	curve()	|	✅	|		|		|
 |	curveDetail()	|	✅	|		|		|
 |	curveTightness()	|	✅	|		|		|
