@@ -25,10 +25,8 @@ https://github.com/processing/p5.js-website をフォークし、日本語用の
 
 ## Status
 
-本プロジェクトは目下翻訳作業中です。
-詳細な進捗状況は下記ををご覧ください。
-
-- [[プロジェクト進捗状況|ProjectProgressReport]]
+本プロジェクトは目下翻訳作業中です！  
+最新成果物と Issue や PullRequest をご確認ください。 
 
 # Contributing
 
