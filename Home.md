@@ -30,20 +30,6 @@ https://github.com/processing/p5.js-website をフォークし、日本語用の
 
 # Contributing
 
-## コミュニティに参加する
-
-このプロジェクトは有志で集まっているコミュニティで管理・運営・活動をしています。
-
-本プロジェクトにご興味をいただき参加・検討をされる場合は、まずは本プロジェクトのDiscordコミュニティに参加してください！
-
-![Discordコミュニティサーバー](https://github.com/p5js-i18n-ja/p5.js-website/wiki/assets/images/discord-community.png)
-
-- 招待リンク: https://discord.gg/eAypr2BaMU
-
-このDiscordコミュニティではプロジェクトに関する議論、運営、環境構築フォローなどが行われています。
-
-> Discordコミュニティって外から見えずらいので、ちょっと覗いてみるのを躊躇されるかもしれません・・・でも、ご興味ある方は気軽に入ってみてください。合わなければ、すぐに抜けていただいても全然構いません！
-
 ## Fork・プルリクエストで貢献する
 
 このプロジェクトでは [p5js-i18n-ja/p5.js-website](https://github.com/p5js-i18n-ja/p5.js-website) リポジトリに成果物を管理しています。
@@ -68,6 +54,21 @@ Fork・プルリクエスト(PR)の方法については、以下の記事など
 詳細は、Discordコミュニティにて掲載しております。
 
 [Discordコミュニティサーバー::運営GitHubチーム参加](https://discord.com/channels/1086928473492312164/1100419874083307640/1101302140380663859)
+
+## コミュニティに参加する
+
+このプロジェクトは有志で集まっているコミュニティで管理・運営・活動をしています。
+
+本プロジェクトにご興味をいただき参加・検討をされる場合は、まずは本プロジェクトのDiscordコミュニティに参加してください！
+
+![Discordコミュニティサーバー](https://github.com/p5js-i18n-ja/p5.js-website/wiki/assets/images/discord-community.png)
+
+- 招待リンク: https://discord.gg/eAypr2BaMU
+
+このDiscordコミュニティではプロジェクトに関する議論、運営、環境構築フォローなどが行われています。
+
+> Discordコミュニティって外から見えずらいので、ちょっと覗いてみるのを躊躇されるかもしれません・・・でも、ご興味ある方は気軽に入ってみてください。合わなければ、すぐに抜けていただいても全然構いません！
+
 
 # Style Guide, Rules
 
