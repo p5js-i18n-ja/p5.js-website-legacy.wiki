@@ -27,9 +27,9 @@
 ##	02_Data	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	00_Variables.js	|		|		|		|
-|	01_True_and_False.js	|		|		|		|
-|	03_Variable_Scope.js	|		|		|		|
+|	00_Variables.js	|	✅	|		|		|
+|	01_True_and_False.js	|	✅	|		|		|
+|	03_Variable_Scope.js	|	✅	|		|		|
 |	04_Numbers.js	|	✅	|	🏁	|		|
 ##	03_Arrays	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
@@ -142,18 +142,18 @@
 ##	11_Objects	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	01_Objects.js	|		|		|		|
-|	02_Multiple_Objects.js	|		|		|		|
-|	03_Objects_Array.js	|		|		|		|
-|	03_Objects_Optional_Arguments.js	|		|		|		|
-|	04_Inheritance.js	|		|		|		|
-|	05_Composite_Objects.js	|		|		|		|
-|	06_Car_Instances.js	|		|		|		|
+|	01_Objects.js	|	✅	|		|		|
+|	02_Multiple_Objects.js	|	✅	|		|		|
+|	03_Objects_Array.js	|	✅	|		|		|
+|	03_Objects_Optional_Arguments.js	|	✅	|		|		|
+|	04_Inheritance.js	|	✅	|		|		|
+|	05_Composite_Objects.js	|	✅	|		|		|
+|	06_Car_Instances.js	|	✅	|		|		|
 ##	12_Lights	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	02_Directional.js	|		|		|		|
-|	05_Mixture.js	|		|		|		|
+|	02_Directional.js	|	✅	|		|		|
+|	05_Mixture.js	|	✅	|		|		|
 ##	13_Motion	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
@@ -167,20 +167,20 @@
 ##	15_Instance_Mode	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	01_Instantiating.js	|		|		|		|
-|	02_Instance_Container.js	|		|		|		|
+|	01_Instantiating.js	|	✅	|		|		|
+|	02_Instance_Container.js	|	✅	|		|		|
 ##	16_Dom	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	03_Input_Button.js	|		|		|		|
-|	04_Slider.js	|		|		|		|
-|	07_Modify_DOM.js	|		|		|		|
-|	08_Video.js	|		|		|		|
-|	09_Video_Canvas.js	|		|		|		|
-|	10_Video_Pixels.js	|		|		|		|
-|	11_Capture.js	|		|		|		|
-|	12_Drop.js	|		|		|		|
-|	13_DOM_Form_Elements.js	|		|		|		|
+|	03_Input_Button.js	|	✅	|		|		|
+|	04_Slider.js	|	✅	|		|		|
+|	07_Modify_DOM.js	|	✅	|		|		|
+|	08_Video.js	|	✅	|		|		|
+|	09_Video_Canvas.js	|	✅	|		|		|
+|	10_Video_Pixels.js	|	✅	|		|		|
+|	11_Capture.js	|	✅	|		|		|
+|	12_Drop.js	|	✅	|		|		|
+|	13_DOM_Form_Elements.js	|	✅	|		|		|
 ##	17_Drawing	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
@@ -190,16 +190,16 @@
 ##	18_Transform	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	00_Translate.js	|		|		|		|
-|	01_Scale.js	|		|		|		|
-|	02_Rotate.js	|		|		|		|
-|	03_Arm.js	|		|		|		|
+|	00_Translate.js	|	✅	|		|		|
+|	01_Scale.js	|	✅	|		|		|
+|	02_Rotate.js	|	✅	|		|		|
+|	03_Arm.js	|	✅	|		|		|
 ##	19_Typography	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	00_Letters.js	|		|		|		|
-|	01_Words.js	|		|		|		|
-|	02_Text_Rotation.js	|		|		|		|
+|	00_Letters.js	|	✅	|		|		|
+|	01_Words.js	|	✅	|		|		|
+|	02_Text_Rotation.js	|	✅	|		|		|
 ##	20_3D	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
@@ -217,30 +217,30 @@
 ##	21_Input	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	00_Clock.js	|		|		|		|
-|	01_Constrain.js	|		|		|		|
-|	02_Easing.js	|		|		|		|
-|	03_Keyboard.js	|		|		|		|
-|	04_Milliseconds.js	|		|		|		|
-|	05_Mouse1D.js	|		|		|		|
-|	06_Mouse2D.js	|		|		|		|
-|	07_Mouse_Functions.js	|		|		|		|
-|	08_Mouse_Signals.js	|		|		|		|
-|	09_MouseIsPressed.js	|		|		|		|
-|	10_Rollover.js	|		|		|		|
-|	11_Storing_Input.js	|		|		|		|
+|	00_Clock.js	|	✅	|		|		|
+|	01_Constrain.js	|	✅	|		|		|
+|	02_Easing.js	|	✅	|		|		|
+|	03_Keyboard.js	|	✅	|		|		|
+|	04_Milliseconds.js	|	✅	|		|		|
+|	05_Mouse1D.js	|	✅	|		|		|
+|	06_Mouse2D.js	|	✅	|		|		|
+|	07_Mouse_Functions.js	|	✅	|		|		|
+|	08_Mouse_Signals.js	|	✅	|		|		|
+|	09_MouseIsPressed.js	|	✅	|		|		|
+|	10_Rollover.js	|	✅	|		|		|
+|	11_Storing_Input.js	|	✅	|		|		|
 ##	22_Advanced_Data	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	00_Load_Saved_JSON.js	|		|		|		|
-|	01_Load_Saved_Table.js	|		|		|		|
+|	00_Load_Saved_JSON.js	|	✅	|		|		|
+|	01_Load_Saved_Table.js	|	✅	|		|	英語版がおかしい PR済→マージされました	|
 ##	33_Sound	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	00_Load_and_Play_Sound.js	|		|		|		|
-|	01_Preload_Sound.js	|		|		|		|
-|	02_soundFormats.js	|		|		|		|
-|	03_Play_Mode.js	|		|		|		|
+|	00_Load_and_Play_Sound.js	|	✅	|		|		|
+|	01_Preload_Sound.js	|	✅	|		|		|
+|	02_soundFormats.js	|	✅	|		|		|
+|	03_Play_Mode.js	|	✅	|		|		|
 |	04_Pan_SoundFile.js	|		|		|		|
 |	05_Sound_Effect.js	|		|		|		|
 |	06_Manipulate_Sound.js	|		|		|		|
@@ -262,19 +262,19 @@
 ##	35_Mobile	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	00_Acceleration_Ball_Bounce.js	|		|		|		|
-|	01_Simple_Draw.js	|		|		|		|
-|	02_Acceleration_Color.js	|		|		|		|
-|	03_Shake_Ball_Bounce.js	|		|		|		|
-|	04_Tilted_3D_Box.js	|		|		|		|
+|	00_Acceleration_Ball_Bounce.js	|	✅	|		|		|
+|	01_Simple_Draw.js	|	✅	|		|		|
+|	02_Acceleration_Color.js	|	✅	|		|		|
+|	03_Shake_Ball_Bounce.js	|	✅	|		|		|
+|	04_Tilted_3D_Box.js	|	✅	|		|		|
 ##	90_Hello_P5	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	01_shapes.js	|		|		|		|
-|	02_interactivity.js	|		|		|		|
-|	03_interactivity.js	|		|		|		|
-|	04_animate.js	|		|		|		|
-|	04_flocking.js	|		|		|		|
-|	05_weather.js	|		|		|		|
-|	06_drawing.js	|		|		|		|
-|	07_song.js	|		|		|		|
+|	01_shapes.js	|	✅	|		|		|
+|	02_interactivity.js	|	✅	|		|		|
+|	03_interactivity.js	|	✅	|		|		|
+|	04_animate.js	|	✅	|		|		|
+|	04_flocking.js	|	✅	|		|		|
+|	05_weather.js	|	✅	|		|		|
+|	06_drawing.js	|	✅	|		|		|
+|	07_song.js	|	✅	|		|		|
