@@ -6,12 +6,6 @@
 * [チームに参加](https://github.com/p5js-i18n-ja/p5.js-website/wiki#%E3%83%81%E3%83%BC%E3%83%A0%E3%81%AB%E5%8F%82%E5%8A%A0%E3%81%99%E3%82%8B)
 * [プルリクで貢献](https://github.com/p5js-i18n-ja/p5.js-website/wiki#fork%E3%83%97%E3%83%AB%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%81%A7%E8%B2%A2%E7%8C%AE%E3%81%99%E3%82%8B)
 
-### 進捗状況
-* [[プロジェクト全体|ProjectProgressReport]]
-* [[リファレンスページ|ProjectProgressReport_reference]]
-* [[学ぶページ|ProjectProgressReport_learn]]
-* [[サンプルページ|ProjectProgressReport_examples]]
-
 ### ガイダンス
 * [[スタイルガイド|StyleGuide]]
 * [[└参考:VSCode置換|StyleGuide_replace_on_vscode]]
