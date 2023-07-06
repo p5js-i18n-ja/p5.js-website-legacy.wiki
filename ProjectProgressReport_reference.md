@@ -8,11 +8,11 @@
 |	describeElement()	|	✅	|	🏁	|		|
 |	textOutput()	|	✅	|	🏁	|		|
 |	gridOutput()	|	✅	|	🏁	|		|
-|	print()	|	✅	|		|		|
-|	frameCount	|	✅	|		|		|
-|	deltaTime	|	✅	|		|		|
-|	focused	|	✅	|		|		|
-|	cursor()	|	✅	|		|		|
+|	print()	|	✅	|	🏁	|		|
+|	frameCount	|	✅	|	🏁	|		|
+|	deltaTime	|	✅	|	🏃	|		|
+|	focused	|	✅	|	🏃	|		|
+|	cursor()	|	✅	|	🏃	|		|
 |	frameRate()	|	✅	|		|		|
 |	getTargetFrameRate()	|	✅	|		|		|
 |	noCursor()	|	✅	|		|		|
@@ -83,26 +83,26 @@
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
 |	bezier()	|	✅	|	🏁	|		|
-|	bezierDetail()	|	✅	|	🏃	|		|
-|	bezierPoint()	|	✅	|	🏃	|		|
-|	bezierTangent()	|	✅	|	🏃	|		|
-|	curve()	|	✅	|		|		|
+|	bezierDetail()	|	✅	|	🏁	|		|
+|	bezierPoint()	|	✅	|	🏁	|		|
+|	bezierTangent()	|	✅	|	🏁	|		|
+|	curve()	|	✅	|	🏁	|		|
 |	curveDetail()	|	✅	|		|		|
-|	curveTightness()	|	✅	|		|		|
-|	curvePoint()	|	✅	|		|		|
-|	curveTangent()	|	✅	|		|		|
+|	curveTightness()	|	✅	|	🏁	|		|
+|	curvePoint()	|	✅	|	🏁	|		|
+|	curveTangent()	|	✅	|	🏁	|		|
 ###	頂点	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	beginContour()	|	✅	|		|		|
-|	beginShape()	|	✅	|		|		|
-|	bezierVertex()	|	✅	|		|		|
-|	curveVertex()	|	✅	|		|		|
-|	endContour()	|	✅	|		|		|
-|	endShape()	|	✅	|		|		|
-|	quadraticVertex()	|	✅	|		|		|
-|	vertex()	|	✅	|		|		|
-|	normal()	|	✅	|		|		|
+|	beginContour()	|	✅	|	🏁	|		|
+|	beginShape()	|	✅	|	🏁	|		|
+|	bezierVertex()	|	✅	|	🏁	|		|
+|	curveVertex()	|	✅	|	🏁	|		|
+|	endContour()	|	✅	|	🏁	|		|
+|	endShape()	|	✅	|	🏁	|		|
+|	quadraticVertex()	|	✅	|	🏁	|		|
+|	vertex()	|	✅	|	🏁	|		|
+|	normal()	|	✅	|	🏁	|		|
 ###	3D プリミティブ	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
@@ -122,13 +122,13 @@
 ##	定数	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	HALF_PI	|	✅	|		|		|
-|	PI	|	✅	|		|		|
-|	QUARTER_PI	|	✅	|		|		|
-|	TAU	|	✅	|		|		|
-|	TWO_PI	|	✅	|		|		|
-|	DEGREES	|	✅	|		|		|
-|	RADIANS	|	✅	|		|		|
+|	HALF_PI	|	✅	|	🏁	|		|
+|	PI	|	✅	|	🏁	|		|
+|	QUARTER_PI	|	✅	|	🏁	|		|
+|	TAU	|	✅	|	🏁	|		|
+|	TWO_PI	|	✅	|	🏁	|		|
+|	DEGREES	|	✅	|	🏁	|		|
+|	RADIANS	|	✅	|	🏁	|		|
 ##	構造	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
