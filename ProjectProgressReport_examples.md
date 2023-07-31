@@ -17,13 +17,13 @@
 | -- | :--: | :--: | -- |						
 |	00_Points_and_Lines.js	|	✅	|	🏁	|		|
 |	01_Shape_Primitives.js	|	✅	|	🏁	|		|
-|	02_Pie_Chart.js	|	🏃	|		|		|
-|	03_Regular_Polygon.js	|		|		|		|
-|	04_Star.js	|		|		|		|
-|	05_Triangle_Strip.js	|		|		|		|
-|	06_Bezier.js	|		|		|		|
-|	07_3D_Primitives.js	|		|		|		|
-|	08_Trig_Wheels_and_Pie_Chart.js	|		|		|		|
+|	02_Pie_Chart.js	|	✅	|		|		|
+|	03_Regular_Polygon.js	|	✅	|		|		|
+|	04_Star.js	|	✅	|		|		|
+|	05_Triangle_Strip.js	|	✅	|		|		|
+|	06_Bezier.js	|	✅	|		|		|
+|	07_3D_Primitives.js	|	✅	|		|		|
+|	08_Trig_Wheels_and_Pie_Chart.js	|	✅	|		|		|
 ##	02_Data	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
@@ -37,17 +37,17 @@
 |	00_Array.js	|	✅	|	🏁	|		|
 |	01_Array_2d.js	|	✅	|	🏁	|		|
 |	02_Array_Objects.js	|	✅	|	🏁	|		|
-|	03_Walk_Over_2dArray.js	|	🏃	|		|		|
+|	03_Walk_Over_2dArray.js	|	✅	|		|		|
 ##	04_Control	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	00_Iteration.js	|		|		|		|
-|	01_Embedded_Iteration.js	|		|		|		|
-|	02_Conditionals_1.js	|		|		|		|
-|	03_Conditionals_2.js	|		|		|		|
-|	04_Logical_Operators.js	|		|		|		|
-|	05_Logical_Operators_2.js	|		|		|		|
-|	06_Conditional_Shapes.js	|		|		|		|
+|	00_Iteration.js	|	✅	|		|		|
+|	01_Embedded_Iteration.js	|	✅	|		|		|
+|	02_Conditionals_1.js	|	✅	|		|		|
+|	03_Conditionals_2.js	|	✅	|		|		|
+|	04_Logical_Operators.js	|	✅	|		|		|
+|	05_Logical_Operators_2.js	|	✅	|		|		|
+|	06_Conditional_Shapes.js	|	✅	|		|		|
 ##	05_Image	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
@@ -65,39 +65,39 @@
 ##	07_Color	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	00_Hue.js	|		|		|		|
-|	01_Saturation.js	|		|		|		|
-|	02_Brightness.js	|		|		|		|
-|	03_Color_Variables.js	|		|		|		|
-|	04_Relativity.js	|		|		|		|
-|	05_Linear_Gradient.js	|		|		|		|
-|	06_Radial_Gradient.js	|		|		|		|
-|	07_Lerp_Color.js	|		|		|		|
+|	00_Hue.js	|	✅	|		|		|
+|	01_Saturation.js	|	✅	|		|		|
+|	02_Brightness.js	|	✅	|		|		|
+|	03_Color_Variables.js	|	✅	|		|		|
+|	04_Relativity.js	|	✅	|		|		|
+|	05_Linear_Gradient.js	|	✅	|		|		|
+|	06_Radial_Gradient.js	|	✅	|		|		|
+|	07_Lerp_Color.js	|	✅	|		|		|
 ##	08_Math	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	00_incrementdecrement.js	|		|		|		|
-|	01_operatorprecedence.js	|		|		|		|
-|	02_distance1d.js	|		|		|		|
-|	03_distance2d.js	|		|		|		|
-|	04_sine.js	|		|		|		|
-|	05_sincosine.js	|		|		|		|
-|	06_sinewave.js	|		|		|		|
-|	07_additivewave.js	|		|		|		|
-|	08_polartocartesian.js	|		|		|		|
-|	09_arctangent.js	|		|		|		|
-|	10_Interpolate.js	|		|		|		|
-|	11_doubleRandom.js	|		|		|		|
-|	12_random.js	|		|		|		|
-|	13_noise1D.js	|		|		|		|
-|	14_noisewave.js	|		|		|		|
-|	15_Noise2D.js	|		|		|		|
-|	16_Noise3D.js	|		|		|		|
-|	17_Randomchords.js	|		|		|		|
-|	18_randomGaussian.js	|		|		|		|
-|	19_Map.js	|		|		|		|
-|	20_Graphing2DEquations.js	|		|		|		|
-|	21_parametricEquation.js	|		|		|		|
+|	00_incrementdecrement.js	|	✅	|		|		|
+|	01_operatorprecedence.js	|	✅	|		|		|
+|	02_distance1d.js	|	✅	|		|		|
+|	03_distance2d.js	|	✅	|		|		|
+|	04_sine.js	|	✅	|		|		|
+|	05_sincosine.js	|	✅	|		|		|
+|	06_sinewave.js	|	✅	|		|		|
+|	07_additivewave.js	|	✅	|		|		|
+|	08_polartocartesian.js	|	✅	|		|		|
+|	09_arctangent.js	|	✅	|		|		|
+|	10_Interpolate.js	|	✅	|		|		|
+|	11_doubleRandom.js	|	✅	|		|		|
+|	12_random.js	|	✅	|		|		|
+|	13_noise1D.js	|	✅	|		|		|
+|	14_noisewave.js	|	✅	|		|		|
+|	15_Noise2D.js	|	✅	|		|		|
+|	16_Noise3D.js	|	✅	|		|		|
+|	17_Randomchords.js	|	✅	|		|		|
+|	18_randomGaussian.js	|	✅	|		|		|
+|	19_Map.js	|	✅	|		|		|
+|	20_Graphing2DEquations.js	|	✅	|		|		|
+|	21_parametricEquation.js	|	✅	|		|		|
 ##	09_Simulate	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
@@ -127,18 +127,18 @@
 ##	10_Interaction	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
-|	10_Tickle.js	|		|		|		|
-|	11_WeightLine.js	|		|		|		|
-|	20_Follow1.js	|		|		|		|
-|	21_Follow2.js	|		|		|		|
-|	22_Follow3.js	|		|		|		|
-|	23_snake.js	|		|		|		|
-|	24_Wavemaker.js	|		|		|		|
-|	25_reach1.js	|		|		|		|
-|	26_reach2.js	|		|		|		|
-|	27_reach3.js	|		|		|		|
-|	28_ArduinoSensor.js	|		|		|		|
-|	29_kaleidoscope.js	|		|		|		|
+|	10_Tickle.js	|	✅	|		|		|
+|	11_WeightLine.js	|	✅	|		|		|
+|	20_Follow1.js	|	✅	|		|		|
+|	21_Follow2.js	|	✅	|		|		|
+|	22_Follow3.js	|	✅	|		|		|
+|	23_snake.js	|	✅	|		|		|
+|	24_Wavemaker.js	|	✅	|		|		|
+|	25_reach1.js	|	✅	|		|		|
+|	26_reach2.js	|	✅	|		|		|
+|	27_reach3.js	|	✅	|		|		|
+|	28_ArduinoSensor.js	|	✅	|		|		|
+|	29_kaleidoscope.js	|	✅	|		|		|
 ##	11_Objects	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
@@ -241,24 +241,24 @@
 |	01_Preload_Sound.js	|	✅	|		|		|
 |	02_soundFormats.js	|	✅	|		|		|
 |	03_Play_Mode.js	|	✅	|		|		|
-|	04_Pan_SoundFile.js	|		|		|		|
-|	05_Sound_Effect.js	|		|		|		|
-|	06_Manipulate_Sound.js	|		|		|		|
-|	07_Amplitude_Analysis.js	|		|		|		|
-|	08_Noise_Envelope.js	|		|		|		|
-|	09_Note_Envelope.js	|		|		|		|
-|	10_Oscillator_Waveform.js	|		|		|		|
-|	11_Live_Input.js	|		|		|		|
-|	12_FFT_Spectrum.js	|		|		|		|
-|	13_Mic_Threshold.js	|		|		|		|
-|	14_Filter_LowPass.js	|		|		|		|
-|	15_Filter_BandPass.js	|		|		|		|
-|	16_Delay.js	|		|		|		|
-|	17_Reverb.js	|		|		|		|
-|	18_Convolution_Reverb.js	|		|		|		|
-|	19_Record_Save.js	|		|		|		|
-|	21_FreqModulation.js	|		|		|		|
-|	22_AmplitudeModulation.js	|		|		|		|
+|	04_Pan_SoundFile.js	|	✅	|		|		|
+|	05_Sound_Effect.js	|	✅	|		|		|
+|	06_Manipulate_Sound.js	|	✅	|		|		|
+|	07_Amplitude_Analysis.js	|	✅	|		|		|
+|	08_Noise_Envelope.js	|	✅	|		|		|
+|	09_Note_Envelope.js	|	✅	|		|		|
+|	10_Oscillator_Waveform.js	|	✅	|		|		|
+|	11_Live_Input.js	|	✅	|		|		|
+|	12_FFT_Spectrum.js	|	✅	|		|		|
+|	13_Mic_Threshold.js	|	✅	|		|		|
+|	14_Filter_LowPass.js	|	✅	|		|		|
+|	15_Filter_BandPass.js	|	✅	|		|		|
+|	16_Delay.js	|	✅	|		|		|
+|	17_Reverb.js	|	✅	|		|		|
+|	18_Convolution_Reverb.js	|	✅	|		|		|
+|	19_Record_Save.js	|	✅	|		|		|
+|	21_FreqModulation.js	|	✅	|		|		|
+|	22_AmplitudeModulation.js	|	✅	|		|		|
 ##	35_Mobile	
 | エリア | 翻訳状況 | レビュー状況 | メモ |
 | -- | :--: | :--: | -- |						
