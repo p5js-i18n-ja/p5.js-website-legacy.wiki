@@ -1,3 +1,8 @@
+# このページは旧バージョンです
+新バージョンはこちら： https://github.com/p5js-i18n-ja/p5.js-website/wiki
+
+---
+
 ![p5.js i18n ja](https://github.com/p5js-i18n-ja/p5.js-website-legacy/wiki/assets/images/p5js-website-ja-jp-640x320.png)
 
 p5.jsウェブサイトの日本語訳プロジェクトに興味を持ってくださりありがとうございます！  
